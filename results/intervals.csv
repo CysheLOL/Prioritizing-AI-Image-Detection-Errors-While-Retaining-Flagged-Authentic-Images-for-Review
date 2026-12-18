@@ -1,0 +1,13 @@
+dataset,method,reference,metric,draws,lower_count,upper_count,lower_per_100,upper_per_100
+cifake,PD,PA,errors,2000,-138.0,-85.975,-0.354419,-0.220805
+cifake,PD,PA,images,2000,1295.0,1462.0,3.325885,3.754783
+cifake,Flow,PD,errors,2000,8.0,34.0,0.020546,0.087321
+cifake,Flow,PD,images,2000,-126.0,-44.975,-0.3236,-0.115507
+cifake,Flow,PA,errors,2000,-116.0,-67.0,-0.297917,-0.172073
+cifake,Flow,PA,images,2000,1202.0,1377.025,3.087038,3.536546
+tiny_genimage,PD,PA,errors,2000,-12.0,30.0,-0.171429,0.428571
+tiny_genimage,PD,PA,images,2000,82.0,121.0,1.171429,1.728571
+tiny_genimage,Flow,PD,errors,2000,-4.0,17.0,-0.057143,0.242857
+tiny_genimage,Flow,PD,images,2000,-7.0,11.0,-0.1,0.157143
+tiny_genimage,Flow,PA,errors,2000,-5.025,34.0,-0.071786,0.485714
+tiny_genimage,Flow,PA,images,2000,83.0,125.0,1.185714,1.785714
